@@ -76,6 +76,13 @@ const games: PageItem[] = [
 		previewUrl: "https://capybara.motlin.com/og.jpg",
 	},
 	{
+		title: "RGB Colors",
+		description: "Twelve neon color games: mix red, green and blue by eye, hunt shades, sort gradients",
+		link: "https://rgb.motlin.com/",
+		iconUrl: "/img/rgb-favicon.svg",
+		previewUrl: "https://rgb.motlin.com/og.jpg",
+	},
+	{
 		title: "Grid Lines",
 		description: "A puzzle game where you draw lines through all connections on a grid",
 		link: "/lines",
