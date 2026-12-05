@@ -515,6 +515,27 @@
 					"language": "TypeScript"
 				},
 				{
+					"id": "rgb",
+					"name": "RGB Colors",
+					"repoUrl": "https://github.com/motlin/rgb",
+					"description": "Twelve color games in a neon arcade cabinet. Mix red, green and blue by eye to match a target, find a shade hidden in a generated picture, spot the odd tile, sort gradients, cancel out a color filter, play Color Simon, and challenge a friend to guess a secret color. Scores use the CIEDE2000 color difference, and it installs and plays offline.",
+					"links": [
+						{
+							"url": "https://github.com/motlin/rgb",
+							"label": "GitHub"
+						},
+						{
+							"url": "https://rgb.motlin.com/",
+							"label": "Play"
+						}
+					],
+					"techStack": ["TypeScript", "Vite", "Canvas"],
+					"features": ["Twelve Game Modes", "CIEDE2000 Scoring", "Two-Player Mode"],
+					"githubRepo": "motlin/rgb",
+					"iconUrl": "/img/rgb-favicon.svg",
+					"language": "TypeScript"
+				},
+				{
 					"id": "motlin-com",
 					"name": "motlin.com",
 					"repoUrl": "https://github.com/motlin/motlin.com",
