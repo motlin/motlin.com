@@ -321,90 +321,6 @@
 					"license": "MIT"
 				},
 				{
-					"id": "quarto",
-					"name": "QuartoBot",
-					"repoUrl": "https://github.com/motlin/quarto",
-					"description": "Play Quarto against a perfect-play opponent. Choose your opponent's piece, line up four pieces sharing a trait, and explore move annotations from a Rust solver running in the browser.",
-					"links": [
-						{
-							"url": "https://github.com/motlin/quarto",
-							"label": "GitHub"
-						},
-						{
-							"url": "https://quarto.motlin.com/",
-							"label": "Play"
-						}
-					],
-					"techStack": ["React", "Rust", "WebAssembly"],
-					"features": ["Perfect-Play Opponent", "Move Annotations", "Two Rule Variants"],
-					"githubRepo": "motlin/quarto",
-					"iconUrl": "/img/quarto-favicon.svg",
-					"language": "TypeScript"
-				},
-				{
-					"id": "neighbors",
-					"name": "Neighbors",
-					"repoUrl": "https://github.com/motlin/neighbors",
-					"description": "A single-player logic puzzle. Place a bag of numbered buildings on an empty grid until every building's number agrees with the neighbors touching it, or design your own level and share it as a one-line code.",
-					"links": [
-						{
-							"url": "https://github.com/motlin/neighbors",
-							"label": "GitHub"
-						},
-						{
-							"url": "https://neighbors.motlin.com/",
-							"label": "Play"
-						}
-					],
-					"techStack": ["React", "TypeScript"],
-					"features": ["Six Building Types", "Level Designer", "Shareable Puzzle Codes"],
-					"githubRepo": "motlin/neighbors",
-					"iconUrl": "/img/neighbors-favicon.svg",
-					"language": "TypeScript"
-				},
-				{
-					"id": "cublitz",
-					"name": "Cublitz",
-					"repoUrl": "https://github.com/motlin/cublitz",
-					"description": "A rolling paint puzzle. Roll a cube through puddles of paint to color its faces, then bring it to the target past gates, switches, boxes and doors. Includes 31 campaign levels, an infinite mode, and a level editor with shareable links.",
-					"links": [
-						{
-							"url": "https://github.com/motlin/cublitz",
-							"label": "GitHub"
-						},
-						{
-							"url": "https://cublitz.motlin.com/",
-							"label": "Play"
-						}
-					],
-					"techStack": ["TypeScript", "Vite"],
-					"features": ["31 Campaign Levels", "Infinite Mode", "Level Editor"],
-					"githubRepo": "motlin/cublitz",
-					"iconUrl": "/img/cublitz-favicon.svg",
-					"language": "TypeScript"
-				},
-				{
-					"id": "animal-kingdom",
-					"name": "Animal Kingdom",
-					"repoUrl": "https://github.com/motlin/animal-kingdom",
-					"description": "A turn-based, free-for-all battle for 2 to 6 players on one device. Each player picks an animal with its own special ability, then attacks, heals, or shields until the last animal standing wins.",
-					"links": [
-						{
-							"url": "https://github.com/motlin/animal-kingdom",
-							"label": "GitHub"
-						},
-						{
-							"url": "https://animal-kingdom.motlin.com/",
-							"label": "Play"
-						}
-					],
-					"techStack": ["React", "TypeScript"],
-					"features": ["2 to 6 Players", "Unique Animal Abilities", "Hot-Seat Play"],
-					"githubRepo": "motlin/animal-kingdom",
-					"iconUrl": "/img/animal-kingdom-icon.png",
-					"language": "TypeScript"
-				},
-				{
 					"id": "hex-zero",
 					"name": "Hex Zero",
 					"repoUrl": "https://github.com/motlin/hex-zero",
@@ -431,108 +347,43 @@
 					"license": "MIT"
 				},
 				{
-					"id": "l-game",
-					"name": "The L Game",
-					"repoUrl": "https://github.com/motlin/l-game",
-					"description": "Edward de Bono's two-player blocking game on a 4 by 4 board, against a friend or a computer that has solved every position. Includes a four-player battle on a collapsing floor, a Moving Tiles variant, T-piece variants, position codes and a move tree.",
+					"id": "levi",
+					"name": "Levi's Games",
+					"repoUrl": "https://github.com/motlin/levi",
+					"description": "Games Levi and I made together: QuartoBot, Elemental Arena, Neighbors, Cublitz, Animal Kingdom, The L Game, Dragon Code, Build It!, RGB Colors and Grid Lines.",
 					"links": [
 						{
-							"url": "https://github.com/motlin/l-game",
+							"url": "https://github.com/motlin/levi",
 							"label": "GitHub"
 						},
 						{
-							"url": "https://l-game.motlin.com/",
-							"label": "Play"
+							"url": "https://levi.motlin.com/",
+							"label": "Website"
 						}
 					],
-					"techStack": ["TypeScript", "Vite"],
-					"features": ["Solved Computer Opponent", "Four-Player Battle", "Position Codes"],
-					"githubRepo": "motlin/l-game",
-					"iconUrl": "/img/l-game-favicon.svg",
+					"techStack": ["Docusaurus", "React"],
+					"features": ["Collaboration", "Strategy Games", "Party Games"],
+					"githubRepo": "motlin/levi",
 					"language": "TypeScript"
 				},
 				{
-					"id": "dragon-code",
-					"name": "Dragon Code",
-					"repoUrl": "https://github.com/motlin/dragon-code",
-					"description": "A block-coding puzzle game where you are the dragon. Read every knight's looping code, snap together a spell from blocks with loops, conditions, variables and math, and run it step by step. Includes a 55-level campaign, an endless siege of generated waves, a level editor with a solver, and a shared gallery of player levels and high scores.",
+					"id": "nathan",
+					"name": "Nathan's Games",
+					"repoUrl": "https://github.com/motlin/nathan",
+					"description": "Games Nathan and I made together, starting with Capybara Run Run.",
 					"links": [
 						{
-							"url": "https://github.com/motlin/dragon-code",
+							"url": "https://github.com/motlin/nathan",
 							"label": "GitHub"
 						},
 						{
-							"url": "https://dragon-code.motlin.com/",
-							"label": "Play"
+							"url": "https://nathan.motlin.com/",
+							"label": "Website"
 						}
 					],
-					"techStack": ["TypeScript", "Vite", "Cloudflare Workers", "D1"],
-					"features": ["Block Coding", "Level Editor", "Endless Siege"],
-					"githubRepo": "motlin/dragon-code",
-					"iconUrl": "/img/dragon-code-favicon.svg",
-					"language": "TypeScript"
-				},
-				{
-					"id": "build-it",
-					"name": "Build It!",
-					"repoUrl": "https://github.com/motlin/build-it",
-					"description": "A party platformer for friends on one screen, with CPU players to fill out the field. Players vote on a course, take turns placing a piece each round, from springs, lifts and clouds to saws, cannons and fire bars, then race from the start to the flag for points. Solo practice saves your best time on every level.",
-					"links": [
-						{
-							"url": "https://github.com/motlin/build-it",
-							"label": "GitHub"
-						},
-						{
-							"url": "https://build-it.motlin.com/",
-							"label": "Play"
-						}
-					],
-					"techStack": ["TypeScript", "Vite", "Canvas"],
-					"features": ["Party Game", "CPU Players", "Solo Practice"],
-					"githubRepo": "motlin/build-it",
-					"iconUrl": "/img/build-it-favicon.svg",
-					"language": "TypeScript"
-				},
-				{
-					"id": "capybara",
-					"name": "Capybara Run Run",
-					"repoUrl": "https://github.com/motlin/capybara",
-					"description": "A pixel-art arcade game where a capybara dodges swords falling from the sky. Raise a bubble shield to bounce blades away, earn bombs to clear sword storms, grab wings to fly, and play from noon through sunset into night.",
-					"links": [
-						{
-							"url": "https://github.com/motlin/capybara",
-							"label": "GitHub"
-						},
-						{
-							"url": "https://capybara.motlin.com/",
-							"label": "Play"
-						}
-					],
-					"techStack": ["TypeScript", "Vite", "Canvas"],
-					"features": ["Arcade", "Pixel Art", "Offline PWA"],
-					"githubRepo": "motlin/capybara",
-					"iconUrl": "/img/capybara-favicon.svg",
-					"language": "TypeScript"
-				},
-				{
-					"id": "rgb",
-					"name": "RGB Colors",
-					"repoUrl": "https://github.com/motlin/rgb",
-					"description": "Twelve color games in a neon arcade cabinet. Mix red, green and blue by eye to match a target, find a shade hidden in a generated picture, spot the odd tile, sort gradients, cancel out a color filter, play Color Simon, and challenge a friend to guess a secret color. Scores use the CIEDE2000 color difference, and it installs and plays offline.",
-					"links": [
-						{
-							"url": "https://github.com/motlin/rgb",
-							"label": "GitHub"
-						},
-						{
-							"url": "https://rgb.motlin.com/",
-							"label": "Play"
-						}
-					],
-					"techStack": ["TypeScript", "Vite", "Canvas"],
-					"features": ["Twelve Game Modes", "CIEDE2000 Scoring", "Two-Player Mode"],
-					"githubRepo": "motlin/rgb",
-					"iconUrl": "/img/rgb-favicon.svg",
+					"techStack": ["Docusaurus", "React"],
+					"features": ["Collaboration", "Arcade Games"],
+					"githubRepo": "motlin/nathan",
 					"language": "TypeScript"
 				},
 				{
