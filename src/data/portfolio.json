@@ -494,6 +494,27 @@
 					"language": "TypeScript"
 				},
 				{
+					"id": "capybara",
+					"name": "Capybara Run Run",
+					"repoUrl": "https://github.com/motlin/capybara",
+					"description": "A pixel-art arcade game where a capybara dodges swords falling from the sky. Raise a bubble shield to bounce blades away, earn bombs to clear sword storms, grab wings to fly, and play from noon through sunset into night.",
+					"links": [
+						{
+							"url": "https://github.com/motlin/capybara",
+							"label": "GitHub"
+						},
+						{
+							"url": "https://capybara.motlin.com/",
+							"label": "Play"
+						}
+					],
+					"techStack": ["TypeScript", "Vite", "Canvas"],
+					"features": ["Arcade", "Pixel Art", "Offline PWA"],
+					"githubRepo": "motlin/capybara",
+					"iconUrl": "/img/capybara-favicon.svg",
+					"language": "TypeScript"
+				},
+				{
 					"id": "motlin-com",
 					"name": "motlin.com",
 					"repoUrl": "https://github.com/motlin/motlin.com",
