@@ -69,6 +69,13 @@ const games: PageItem[] = [
 		previewUrl: "https://build-it.motlin.com/og.jpg",
 	},
 	{
+		title: "Capybara Run Run",
+		description: "A pixel-art arcade game: help a capybara dodge the swords falling from the sky",
+		link: "https://capybara.motlin.com/",
+		iconUrl: "/img/capybara-favicon.svg",
+		previewUrl: "https://capybara.motlin.com/og.jpg",
+	},
+	{
 		title: "Grid Lines",
 		description: "A puzzle game where you draw lines through all connections on a grid",
 		link: "/lines",
