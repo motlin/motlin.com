@@ -1,0 +1,17 @@
+# The built site as static assets on a Worker, with no Worker script.
+#
+#   just worker   builds and serves build/ on miniflare
+#   just deploy   deploys to motlin.com and www.motlin.com
+#
+# The custom domains are flags on `wrangler deploy` (see the deploy script in package.json and
+# .github/workflows/deploy.yml) rather than routes here, so local runs never claim them.
+# www.motlin.com redirects to motlin.com through a zone Redirect Rule, which runs before the Worker.
+name = "motlin-com"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "build"
+# Docusaurus builds with trailingSlash: false, so /blog/foo is build/blog/foo.html. The default
+# auto-trailing-slash handling serves that file at /blog/foo and redirects /blog/foo/ and /blog/foo.html to it.
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
