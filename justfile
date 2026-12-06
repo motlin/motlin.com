@@ -33,8 +33,12 @@ start-drafts: install
 serve: build
     pnpm run serve --port 4000
 
-# `pnpm run deploy`
-deploy: install
+# Build and serve build/ on miniflare, the way Cloudflare serves it
+worker *args: build
+    wrangler dev {{ args }}
+
+# Deploy build/ to motlin.com and www.motlin.com
+deploy: build
     pnpm run deploy
 
 # `pnpm run clear`

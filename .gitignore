@@ -26,6 +26,7 @@ yarn-error.log*
 
 .envrc
 /.vite/
+/.wrangler
 
 # Local documentation and context
 .llm/
