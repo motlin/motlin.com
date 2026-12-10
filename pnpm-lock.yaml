@@ -246,8 +246,8 @@ importers:
         version: 4.6.7
     devDependencies:
       '@chromatic-com/storybook':
-        specifier: ^5.6.0
-        version: 5.6.0(storybook@10.6.10(@types/react@19.1.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite-plus@1.10.0(@types/node@22.15.3)(@vitest/ui@5.1.2)(esbuild@0.28.2)(jiti@1.21.7)(jsdom@31.0.1(@noble/hashes@1.8.0))(playwright@1.65.2)(terser@5.51.4)(tsx@4.23.15)(typescript@7.0.2)))
+        specifier: ^5.6.1
+        version: 5.6.1(storybook@10.6.10(@types/react@19.1.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite-plus@1.10.0(@types/node@22.15.3)(@vitest/ui@5.1.2)(esbuild@0.28.2)(jiti@1.21.7)(jsdom@31.0.1(@noble/hashes@1.8.0))(playwright@1.65.2)(terser@5.51.4)(tsx@4.23.15)(typescript@7.0.2)))
       '@docusaurus/eslint-plugin':
         specifier: ^3.10.2
         version: 3.10.2(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)
@@ -1045,11 +1045,11 @@ packages:
   '@chevrotain/utils@13.2.0':
     resolution: {integrity: sha512-SzKYY68rseOrb9KILVzPsl6SjkQtdWw01SRGB5aCVI5kFcHltQsOYV3JB0Ffst72DgkvHCyDQ0NLwxtmCCf97Q==}
 
-  '@chromatic-com/storybook@5.6.0':
-    resolution: {integrity: sha512-Z7YMtr9DVwegQeWcBeQaiK5dLcAvgpX53Qr/eGGYTyAEqTb1meUr5VQNq1wmst0Lj+gT6lQEco0PuFfUuf3jzA==}
-    engines: {node: '>=20.0.0', yarn: '>=1.22.18'}
+  '@chromatic-com/storybook@5.6.1':
+    resolution: {integrity: sha512-5MspKOlhebkAqpPLdqGm9SdOeg0icyv96mVq8CtjpqCqKmVV5o+WTxidcSyXcgN6UKSxYqEF2V8fDy9mUu1F7A==}
+    engines: {node: '>=20.0.0'}
     peerDependencies:
-      storybook: ^0.0.0-0 || ^10.1.0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0
+      storybook: ^0.0.0-0 || ^10.1.0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0 || ^11.1.0-0
 
   '@cloudflare/kv-asset-handler@0.5.1':
     resolution: {integrity: sha512-48OysfSW3MkQY1XjkhkpPkgrEkOvgfoyHzA2eyX5wpzFpijC02uWigv3hkNdJdT3C7ybW/U17yYHXeR68pLeww==}
@@ -9574,7 +9574,7 @@ snapshots:
 
   '@chevrotain/utils@13.2.0': {}
 
-  '@chromatic-com/storybook@5.6.0(storybook@10.6.10(@types/react@19.1.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite-plus@1.10.0(@types/node@22.15.3)(@vitest/ui@5.1.2)(esbuild@0.28.2)(jiti@1.21.7)(jsdom@31.0.1(@noble/hashes@1.8.0))(playwright@1.65.2)(terser@5.51.4)(tsx@4.23.15)(typescript@7.0.2)))':
+  '@chromatic-com/storybook@5.6.1(storybook@10.6.10(@types/react@19.1.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite-plus@1.10.0(@types/node@22.15.3)(@vitest/ui@5.1.2)(esbuild@0.28.2)(jiti@1.21.7)(jsdom@31.0.1(@noble/hashes@1.8.0))(playwright@1.65.2)(terser@5.51.4)(tsx@4.23.15)(typescript@7.0.2)))':
     dependencies:
       '@neoconfetti/react': 1.0.0
       chromatic: 18.13.6
@@ -13418,7 +13418,7 @@ snapshots:
 
   chromatic@18.13.6:
     dependencies:
-      semver: 7.7.3
+      semver: 7.8.6
 
   chrome-trace-event@1.0.4: {}
 
